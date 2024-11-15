@@ -1,8 +1,7 @@
 Dev:
-- setup REDkit project
 - fix todos
-- add logger
 - use annotations
+- initial state
 
 Future:
 - test
