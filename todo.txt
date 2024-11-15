@@ -1,6 +1,8 @@
 Dev:
 - initial state
+- settings
 - check diffs
+- if you wait until a mute would be requested during dialogue, then alt tab, and alt tab back, it fades the music back
 
 Future:
 - test
