@@ -1,0 +1,9 @@
+Dev:
+- setup REDkit project
+- fix todos
+- add logger
+- use annotations
+
+Future:
+- test
+- credit Less Is More
