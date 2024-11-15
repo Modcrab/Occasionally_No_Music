@@ -1,7 +1,6 @@
 Dev:
-- fix todos
-- use annotations
 - initial state
+- check diffs
 
 Future:
 - test
