@@ -1,12 +1,6 @@
 {
     "files": [
         {
-            "path": "scripts\\engine\\game.ws",
-            "level": 0,
-            "seed": 1,
-            "id": "C5D3B3C4-9B89E10A-D970FED2-324411C1"
-        },
-        {
             "path": "scripts\\engine\\sound.ws",
             "level": 0,
             "seed": 1,
