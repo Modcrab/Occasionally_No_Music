@@ -1,9 +1,9 @@
 {
     "name": "modoccasionallynomusic",
-    "modName": "Occasionally No Music",
-    "version": "0.2",
+    "modName": "Delayed Exploration Music After Combat",
+    "version": "1.0rc1",
     "gameVersion": "",
-    "description": "Introduces occasional pauses in the exploration music in order to ease repetitiveness and create some nice ambient moments.",
+    "description": "Introduces a delay before the exploration music fades back in after exiting combat, of variable duration, to avoid awkward changes in music when accidentally breaking from combat, avoid sudden transitions, and to add some variation.",
     "author": "",
     "idSpace": 10000000,
     "workshopId": 0,

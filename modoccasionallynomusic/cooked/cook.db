@@ -11,6 +11,12 @@
             "level": 0,
             "seed": 1,
             "id": "7E182A86-9748306B-21E33975-DE9684EC"
+        },
+        {
+            "path": "witcherscript.toml",
+            "level": 0,
+            "seed": 1,
+            "id": "50C1DBA5-82562075-32B71735-BB86F498"
         }
     ]
 }
