@@ -1,2 +1,2 @@
 # Occasionally_No_Music
- A mod for The Witcher 3 Next-Gen. Introduces occasional pauses in the exploration music in order to ease repetitiveness and create some nice ambient moments. Made with REDkit.
+ A mod for The Witcher 3 Next-Gen. Introduces a delay before the exploration music fades back in after exiting combat, of variable duration, to avoid awkward changes in music when accidentally breaking from combat, avoid sudden transitions, and to add some variation. Made with REDkit.
