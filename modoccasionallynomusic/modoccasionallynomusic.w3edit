@@ -10,6 +10,7 @@
     "workshopId": 0,
     "succesfullyCooked": true,
     "dependencies": [],
+    "useLooseScripts": false,
     "excludedDlc": [
         "dlc1",
         "dlc2",
