@@ -1,0 +1,3 @@
+[modDelayedMusicAfterCombat]
+modDelayedMusicAfterCombatMuteDurationAfterCombatMin=10
+modDelayedMusicAfterCombatMuteDurationAfterCombatMax=25

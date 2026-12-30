@@ -1,9 +1,6 @@
 ﻿// Author: Modcrab
 
 @addField(CScriptSoundSystem)
-var modcrab_hasInit : bool;
-
-@addField(CScriptSoundSystem)
 var modcrab_nextUnMuteTime : float; // engine time in seconds
 
 @addField(CScriptSoundSystem)
@@ -12,27 +9,8 @@ var modcrab_hasScheduledUnMute : bool;
 @addField(CScriptSoundSystem)
 var modcrab_isExplorationMusicMuted : bool;
 
-@addField(CScriptSoundSystem)
-var config_modcrab_muteDurationAfterCombat_max : float; // seconds
-
-@addField(CScriptSoundSystem)
-var config_modcrab_muteDurationAfterCombat_min : float; // seconds
-
-@addMethod(CScriptSoundSystem) function Modcrab_Init()
-{
-	// config
-	config_modcrab_muteDurationAfterCombat_max = 25;
-	config_modcrab_muteDurationAfterCombat_min = 10;
-
-	modcrab_hasInit = true;
-}
-
 @addMethod(CScriptSoundSystem) function Modcrab_Tick()
 {
-	// init once, first time
-	if (!modcrab_hasInit)
-		Modcrab_Init();
-
 	// check if something is scheduled, and check if the scheduled time has been met
 	if (modcrab_hasScheduledUnMute && theGame.GetEngineTimeAsSeconds() > modcrab_nextUnMuteTime)
 	{
@@ -88,8 +66,34 @@ var config_modcrab_muteDurationAfterCombat_min : float; // seconds
 
 @addMethod(CScriptSoundSystem) function Modcrab_MuteDurationAfterCombat()
 {
+	var muteDurationAfterCombat_min : int;
+	var muteDurationAfterCombat_max : int;
+	var muteTimeSeconds : float;
+	var configWrapper : CInGameConfigWrapper;
+
+	configWrapper = theGame.GetInGameConfigWrapper();
+	if (configWrapper)
+	{
+		muteDurationAfterCombat_min = StringToInt(configWrapper.GetVarValue('modDelayedMusicAfterCombat', 'modDelayedMusicAfterCombatMuteDurationAfterCombatMin'));
+		muteDurationAfterCombat_max = StringToInt(configWrapper.GetVarValue('modDelayedMusicAfterCombat', 'modDelayedMusicAfterCombatMuteDurationAfterCombatMax'));
+	}
+	else
+	{
+		muteDurationAfterCombat_min = 10;
+		muteDurationAfterCombat_max = 25;
+	}
+
+	if (muteDurationAfterCombat_max <= muteDurationAfterCombat_min)
+	{
+		muteTimeSeconds = muteDurationAfterCombat_min;
+	}
+	else
+	{
+		muteTimeSeconds = RandRangeF(muteDurationAfterCombat_max, muteDurationAfterCombat_min);
+	}
+
 	Modcrab_SetMuted(true);
-	Modcrab_ScheduleUnMute(RandRangeF(config_modcrab_muteDurationAfterCombat_max, config_modcrab_muteDurationAfterCombat_min));
+	Modcrab_ScheduleUnMute(muteTimeSeconds);
 }
 
 @addMethod(CScriptSoundSystem) function Modcrab_UnMuteDurationIndefinite()

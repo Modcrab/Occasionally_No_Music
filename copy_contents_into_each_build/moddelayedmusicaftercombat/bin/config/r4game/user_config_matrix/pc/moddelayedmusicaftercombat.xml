@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<UserConfig>
+		<Group id="modDelayedMusicAfterCombat" displayName="Mods.mod_delayed_music_after_combat_display_name">
+			<PresetsArray>
+				<Preset id="0" displayName="mod_delayed_music_after_combat_durations_default">
+					<Entry varId="modDelayedMusicAfterCombatMuteDurationAfterCombatMin" value="10"/>
+					<Entry varId="modDelayedMusicAfterCombatMuteDurationAfterCombatMax" value="25"/>
+				</Preset>
+			</PresetsArray>
+			<VisibleVars>
+				<Var id="modDelayedMusicAfterCombatMuteDurationAfterCombatMin" displayName="mod_delayed_music_after_combat_mute_duration_after_combat_min" displayType="SLIDER;0;180;180"/>
+				<Var id="modDelayedMusicAfterCombatMuteDurationAfterCombatMax" displayName="mod_delayed_music_after_combat_mute_duration_after_combat_max" displayType="SLIDER;0;180;180"/>
+			</VisibleVars>
+		</Group>
+</UserConfig>
