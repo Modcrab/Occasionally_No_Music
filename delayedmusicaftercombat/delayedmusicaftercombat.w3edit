@@ -1,7 +1,7 @@
 {
     "name": "delayedmusicaftercombat",
     "modName": "Delayed Music After Combat",
-    "version": "1.0dev",
+    "version": "1.0rc1",
     "gameVersion": "29",
     "description": "Introduces a delay before the exploration music fades back in after exiting combat, of variable duration, to avoid awkward changes in music when accidentally breaking from combat, avoid sudden transitions, and to add some variation.",
     "thumbnail": "",
