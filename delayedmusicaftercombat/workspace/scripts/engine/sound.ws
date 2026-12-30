@@ -255,8 +255,6 @@ import class CScriptSoundSystem extends CObject
 		
 		EnterDefaultState();
 
-		Modcrab_OnExitSoundGameState( gameState ); // modcrab
-
 		return true;
 	}
 	

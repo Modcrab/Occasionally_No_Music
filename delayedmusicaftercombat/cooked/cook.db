@@ -1,0 +1,16 @@
+{
+    "files": [
+        {
+            "path": "scripts\\delayedmusicaftercombatannotation.ws",
+            "level": 0,
+            "seed": 1,
+            "id": "05A54AAE-6DF5D193-FD1339E1-D02C2CFA"
+        },
+        {
+            "path": "scripts\\engine\\sound.ws",
+            "level": 0,
+            "seed": 1,
+            "id": "1460118D-BF36C2BC-174362C1-59A0FA8E"
+        }
+    ]
+}
